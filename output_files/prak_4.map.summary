@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Wed Feb 25 12:26:30 2026
+Quartus Prime Version : 17.1.0 Build 590 10/25/2017 SJ Lite Edition
+Revision Name : prak_4
+Top-level Entity Name : prak_4_top
+Family : MAX 10
+Total logic elements : 2,425
+    Total combinational functions : 2,109
+    Dedicated logic registers : 1,319
+Total registers : 1319
+Total pins : 72
+Total virtual pins : 0
+Total memory bits : 420,864
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

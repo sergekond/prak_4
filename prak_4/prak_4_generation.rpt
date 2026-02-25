@@ -1,0 +1,179 @@
+Info: Starting: Create block symbol file (.bsf)
+Info: qsys-generate C:\Users\user\Desktop\dz\mk\prak_4\prak_4.qsys --block-symbol-file --output-directory=C:\Users\user\Desktop\dz\mk\prak_4\prak_4 --family="MAX 10" --part=10M50DAF484C7G
+Progress: Loading prak_4/prak_4.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 17.1]
+Progress: Parameterizing module clk_0
+Progress: Adding echo [altera_avalon_pio 17.1]
+Progress: Parameterizing module echo
+Progress: Adding hex_0 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_0
+Progress: Adding hex_1 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_1
+Progress: Adding hex_2 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_2
+Progress: Adding hex_3 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_3
+Progress: Adding hex_4 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_4
+Progress: Adding hex_5 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_5
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 17.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Adding leds [altera_avalon_pio 17.1]
+Progress: Parameterizing module leds
+Progress: Adding nios2_qsys_0 [altera_nios2_qsys 16.1]
+Progress: Parameterizing module nios2_qsys_0
+Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 17.1]
+Progress: Parameterizing module onchip_memory2_0
+Progress: Adding switches [altera_avalon_pio 17.1]
+Progress: Parameterizing module switches
+Progress: Adding trig [altera_avalon_pio 17.1]
+Progress: Parameterizing module trig
+Progress: Adding uart [altera_avalon_uart 17.1]
+Progress: Parameterizing module uart
+Progress: Adding uart_0 [altera_avalon_uart 17.1]
+Progress: Parameterizing module uart_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: prak_4.echo: PIO inputs are not hardwired in test bench. Undefined values will be read from PIO inputs during simulation.
+Info: prak_4.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Warning: prak_4.nios2_qsys_0: Nios II Classic cores are no longer recommended for new projects
+Info: prak_4.switches: PIO inputs are not hardwired in test bench. Undefined values will be read from PIO inputs during simulation.
+Info: qsys-generate succeeded.
+Info: Finished: Create block symbol file (.bsf)
+Info: 
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate C:\Users\user\Desktop\dz\mk\prak_4\prak_4.qsys --synthesis=VERILOG --output-directory=C:\Users\user\Desktop\dz\mk\prak_4\prak_4\synthesis --family="MAX 10" --part=10M50DAF484C7G
+Progress: Loading prak_4/prak_4.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 17.1]
+Progress: Parameterizing module clk_0
+Progress: Adding echo [altera_avalon_pio 17.1]
+Progress: Parameterizing module echo
+Progress: Adding hex_0 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_0
+Progress: Adding hex_1 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_1
+Progress: Adding hex_2 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_2
+Progress: Adding hex_3 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_3
+Progress: Adding hex_4 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_4
+Progress: Adding hex_5 [altera_avalon_pio 17.1]
+Progress: Parameterizing module hex_5
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 17.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Adding leds [altera_avalon_pio 17.1]
+Progress: Parameterizing module leds
+Progress: Adding nios2_qsys_0 [altera_nios2_qsys 16.1]
+Progress: Parameterizing module nios2_qsys_0
+Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 17.1]
+Progress: Parameterizing module onchip_memory2_0
+Progress: Adding switches [altera_avalon_pio 17.1]
+Progress: Parameterizing module switches
+Progress: Adding trig [altera_avalon_pio 17.1]
+Progress: Parameterizing module trig
+Progress: Adding uart [altera_avalon_uart 17.1]
+Progress: Parameterizing module uart
+Progress: Adding uart_0 [altera_avalon_uart 17.1]
+Progress: Parameterizing module uart_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: prak_4.echo: PIO inputs are not hardwired in test bench. Undefined values will be read from PIO inputs during simulation.
+Info: prak_4.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Warning: prak_4.nios2_qsys_0: Nios II Classic cores are no longer recommended for new projects
+Info: prak_4.switches: PIO inputs are not hardwired in test bench. Undefined values will be read from PIO inputs during simulation.
+Info: prak_4: Generating prak_4 "prak_4" for QUARTUS_SYNTH
+Info: echo: Starting RTL generation for module 'prak_4_echo'
+Info: echo:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=prak_4_echo --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0002_echo_gen/ --quartus_dir=D:/intelfpga_lite/17.1/quartus --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0002_echo_gen//prak_4_echo_component_configuration.pl  --do_build_sim=0  ]
+Info: echo: Done RTL generation for module 'prak_4_echo'
+Info: echo: "prak_4" instantiated altera_avalon_pio "echo"
+Info: hex_0: Starting RTL generation for module 'prak_4_hex_0'
+Info: hex_0:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=prak_4_hex_0 --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0003_hex_0_gen/ --quartus_dir=D:/intelfpga_lite/17.1/quartus --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0003_hex_0_gen//prak_4_hex_0_component_configuration.pl  --do_build_sim=0  ]
+Info: hex_0: Done RTL generation for module 'prak_4_hex_0'
+Info: hex_0: "prak_4" instantiated altera_avalon_pio "hex_0"
+Info: jtag_uart_0: Starting RTL generation for module 'prak_4_jtag_uart_0'
+Info: jtag_uart_0:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart -- D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart/generate_rtl.pl --name=prak_4_jtag_uart_0 --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0004_jtag_uart_0_gen/ --quartus_dir=D:/intelfpga_lite/17.1/quartus --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0004_jtag_uart_0_gen//prak_4_jtag_uart_0_component_configuration.pl  --do_build_sim=0  ]
+Info: jtag_uart_0: Done RTL generation for module 'prak_4_jtag_uart_0'
+Info: jtag_uart_0: "prak_4" instantiated altera_avalon_jtag_uart "jtag_uart_0"
+Info: nios2_qsys_0: Starting RTL generation for module 'prak_4_nios2_qsys_0'
+Info: nios2_qsys_0:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/eperlcmd.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/nios2_ip/altera_nios2/cpu_lib -I D:/intelfpga_lite/17.1/quartus/../ip/altera/nios2_ip/altera_nios2/nios_lib -I D:/intelfpga_lite/17.1/quartus/../ip/altera/nios2_ip/altera_nios2 -I D:/intelfpga_lite/17.1/quartus/../ip/altera/nios2_ip/altera_nios2 -- D:/intelfpga_lite/17.1/quartus/../ip/altera/nios2_ip/altera_nios2/generate_rtl.epl --name=prak_4_nios2_qsys_0 --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0005_nios2_qsys_0_gen/ --quartus_bindir=D:/intelfpga_lite/17.1/quartus/bin64 --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0005_nios2_qsys_0_gen//prak_4_nios2_qsys_0_processor_configuration.pl  --do_build_sim=0  ]
+Info: nios2_qsys_0: # 2026.02.18 16:30:57 (*) Starting Nios II generation
+Info: nios2_qsys_0: # 2026.02.18 16:30:57 (*)   Checking for plaintext license.
+Info: nios2_qsys_0: # 2026.02.18 16:30:58 (*)   Couldn't query license setup in Quartus directory D:/intelfpga_lite/17.1/quartus/bin64
+Info: nios2_qsys_0: # 2026.02.18 16:30:58 (*)   Defaulting to contents of LM_LICENSE_FILE environment variable
+Info: nios2_qsys_0: # 2026.02.18 16:30:58 (*)   LM_LICENSE_FILE environment variable is empty
+Info: nios2_qsys_0: # 2026.02.18 16:30:58 (*)   Plaintext license not found.
+Info: nios2_qsys_0: # 2026.02.18 16:30:58 (*)   No license required to generate encrypted Nios II/e.
+Info: nios2_qsys_0: # 2026.02.18 16:30:58 (*)   Elaborating CPU configuration settings
+Info: nios2_qsys_0: # 2026.02.18 16:30:58 (*)   Creating all objects for CPU
+Info: nios2_qsys_0: # 2026.02.18 16:30:59 (*)   Generating RTL from CPU objects
+Info: nios2_qsys_0: # 2026.02.18 16:30:59 (*)   Creating plain-text RTL
+Info: nios2_qsys_0: # 2026.02.18 16:31:01 (*) Done Nios II generation
+Info: nios2_qsys_0: Done RTL generation for module 'prak_4_nios2_qsys_0'
+Info: nios2_qsys_0: "prak_4" instantiated altera_nios2_qsys "nios2_qsys_0"
+Info: onchip_memory2_0: Starting RTL generation for module 'prak_4_onchip_memory2_0'
+Info: onchip_memory2_0:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=prak_4_onchip_memory2_0 --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0006_onchip_memory2_0_gen/ --quartus_dir=D:/intelfpga_lite/17.1/quartus --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0006_onchip_memory2_0_gen//prak_4_onchip_memory2_0_component_configuration.pl  --do_build_sim=0  ]
+Info: onchip_memory2_0: Done RTL generation for module 'prak_4_onchip_memory2_0'
+Info: onchip_memory2_0: "prak_4" instantiated altera_avalon_onchip_memory2 "onchip_memory2_0"
+Info: switches: Starting RTL generation for module 'prak_4_switches'
+Info: switches:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=prak_4_switches --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0007_switches_gen/ --quartus_dir=D:/intelfpga_lite/17.1/quartus --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0007_switches_gen//prak_4_switches_component_configuration.pl  --do_build_sim=0  ]
+Info: switches: Done RTL generation for module 'prak_4_switches'
+Info: switches: "prak_4" instantiated altera_avalon_pio "switches"
+Info: trig: Starting RTL generation for module 'prak_4_trig'
+Info: trig:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio -- D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_pio/generate_rtl.pl --name=prak_4_trig --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0008_trig_gen/ --quartus_dir=D:/intelfpga_lite/17.1/quartus --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0008_trig_gen//prak_4_trig_component_configuration.pl  --do_build_sim=0  ]
+Info: trig: Done RTL generation for module 'prak_4_trig'
+Info: trig: "prak_4" instantiated altera_avalon_pio "trig"
+Info: uart: Starting RTL generation for module 'prak_4_uart'
+Info: uart:   Generation command is [exec D:/intelfpga_lite/17.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga_lite/17.1/quartus/bin64/perl/lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/europa -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga_lite/17.1/quartus/sopc_builder/bin -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_uart -- D:/intelfpga_lite/17.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_uart/generate_rtl.pl --name=prak_4_uart --dir=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0009_uart_gen/ --quartus_dir=D:/intelfpga_lite/17.1/quartus --verilog --config=C:/Users/user/AppData/Local/Temp/alt0502_7151818597063838652.dir/0009_uart_gen//prak_4_uart_component_configuration.pl  --do_build_sim=0  ]
+Info: uart: Done RTL generation for module 'prak_4_uart'
+Info: uart: "prak_4" instantiated altera_avalon_uart "uart"
+Info: avalon_st_adapter: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_001: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_002: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_003: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_004: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_005: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_006: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_007: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_008: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_009: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_010: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_011: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_012: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_013: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_014: Inserting error_adapter: error_adapter_0
+Info: mm_interconnect_0: "prak_4" instantiated altera_mm_interconnect "mm_interconnect_0"
+Info: irq_mapper: "prak_4" instantiated altera_irq_mapper "irq_mapper"
+Info: rst_controller: "prak_4" instantiated altera_reset_controller "rst_controller"
+Info: nios2_qsys_0_data_master_translator: "mm_interconnect_0" instantiated altera_merlin_master_translator "nios2_qsys_0_data_master_translator"
+Info: jtag_uart_0_avalon_jtag_slave_translator: "mm_interconnect_0" instantiated altera_merlin_slave_translator "jtag_uart_0_avalon_jtag_slave_translator"
+Info: nios2_qsys_0_data_master_agent: "mm_interconnect_0" instantiated altera_merlin_master_agent "nios2_qsys_0_data_master_agent"
+Info: jtag_uart_0_avalon_jtag_slave_agent: "mm_interconnect_0" instantiated altera_merlin_slave_agent "jtag_uart_0_avalon_jtag_slave_agent"
+Info: jtag_uart_0_avalon_jtag_slave_agent_rsp_fifo: "mm_interconnect_0" instantiated altera_avalon_sc_fifo "jtag_uart_0_avalon_jtag_slave_agent_rsp_fifo"
+Info: router: "mm_interconnect_0" instantiated altera_merlin_router "router"
+Info: router_001: "mm_interconnect_0" instantiated altera_merlin_router "router_001"
+Info: router_002: "mm_interconnect_0" instantiated altera_merlin_router "router_002"
+Info: router_003: "mm_interconnect_0" instantiated altera_merlin_router "router_003"
+Info: cmd_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux"
+Info: cmd_demux_001: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux_001"
+Info: cmd_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux"
+Info: cmd_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux_001"
+Info: Reusing file C:/Users/user/Desktop/dz/mk/prak_4/prak_4/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: rsp_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux"
+Info: rsp_demux_001: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux_001"
+Info: rsp_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux"
+Info: Reusing file C:/Users/user/Desktop/dz/mk/prak_4/prak_4/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: rsp_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux_001"
+Info: Reusing file C:/Users/user/Desktop/dz/mk/prak_4/prak_4/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: avalon_st_adapter: "mm_interconnect_0" instantiated altera_avalon_st_adapter "avalon_st_adapter"
+Info: error_adapter_0: "avalon_st_adapter" instantiated error_adapter "error_adapter_0"
+Info: prak_4: Done "prak_4" with 31 modules, 45 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis

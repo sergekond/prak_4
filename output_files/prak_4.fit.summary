@@ -1,0 +1,18 @@
+Fitter Status : Successful - Wed Feb 25 12:26:52 2026
+Quartus Prime Version : 17.1.0 Build 590 10/25/2017 SJ Lite Edition
+Revision Name : prak_4
+Top-level Entity Name : prak_4_top
+Family : MAX 10
+Device : 10M50DAF484C7G
+Timing Models : Final
+Total logic elements : 2,316 / 49,760 ( 5 % )
+    Total combinational functions : 2,117 / 49,760 ( 4 % )
+    Dedicated logic registers : 1,311 / 49,760 ( 3 % )
+Total registers : 1311
+Total pins : 72 / 360 ( 20 % )
+Total virtual pins : 0
+Total memory bits : 420,864 / 1,677,312 ( 25 % )
+Embedded Multiplier 9-bit elements : 0 / 288 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )
+UFM blocks : 0 / 1 ( 0 % )
+ADC blocks : 0 / 2 ( 0 % )
